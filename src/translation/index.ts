@@ -1,13 +1,9 @@
-import { TRANSLATIONS_EN } from "./en.ts";
-import { TRANSLATIONS_FR } from "./fr.ts";
-import { TRANSLATIONS_SV } from "./sv.ts";
+import TRANSLATIONS_EN from "./en.json";
+import TRANSLATIONS_FR from "./fr.json";
+import TRANSLATIONS_SV from "./sv.json";
 
-// keyof a union keeps only the keys shared by all languages.
-export type TranslationKey = keyof (
-  | typeof TRANSLATIONS_EN
-  | typeof TRANSLATIONS_FR
-  | typeof TRANSLATIONS_SV
-);
+// English is the reference: the other languages must provide all its keys.
+export type TranslationKey = keyof typeof TRANSLATIONS_EN;
 
 // Keys used in attributes and <title>: plain text, no inline HTML.
 export type TextTranslationKey = Extract<

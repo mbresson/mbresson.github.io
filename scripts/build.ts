@@ -3,7 +3,7 @@ import { createServer } from "node:http";
 import { dirname, extname, join, normalize } from "node:path";
 import { cp, mkdir, readFile, writeFile } from "node:fs/promises";
 import { build, transform } from "esbuild";
-import type * as Page from "./src/index.html.ts";
+import type * as Page from "../src/index.html.ts";
 
 const isDev = process.argv.includes("--dev");
 

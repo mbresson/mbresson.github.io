@@ -3,8 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "tsx build.ts",
-    "dev": "tsx build.ts --dev",
+    "build": "tsx scripts/build.ts",
+    "dev": "tsx scripts/build.ts --dev",
+    "now": "tsx scripts/now.ts",
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
